@@ -1,6 +1,6 @@
 {
 	"name": "renewedvision-pvp",
-	"version": "2.0.0",
+	"version": "2.0.1",
 	"main": "index.js",
 	"scripts": {
 		"build": "companion-module-build",
